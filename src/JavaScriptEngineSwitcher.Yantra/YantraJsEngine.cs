@@ -54,7 +54,7 @@ namespace JavaScriptEngineSwitcher.Yantra
 		/// <summary>
 		/// Version of original JS engine
 		/// </summary>
-		private const string EngineVersion = "1.2.511";
+		private const string EngineVersion = "1.2.513";
 
 		/// <summary>
 		/// Regular expression for working with the error message
