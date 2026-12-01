@@ -12,12 +12,12 @@
    DESCRIPTION
    ===========
    JavaScriptEngineSwitcher.Yantra contains a `YantraJsEngine` adapter (wrapper for the
-   YantraJS (https://github.com/yantrajs/yantra) version 1.2.513).
+   YantraJS (https://github.com/yantrajs/yantra) version 1.2.515).
 
    =============
    RELEASE NOTES
    =============
-   YantraJS was updated to version 1.2.513.
+   YantraJS was updated to version 1.2.515.
 
    =============
    DOCUMENTATION
