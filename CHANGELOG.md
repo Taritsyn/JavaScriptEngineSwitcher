@@ -1,6 +1,10 @@
 Change log
 ==========
 
+## v3.35.4 - December 1, 2026
+ * In JavaScriptEngineSwitcher.Jint added support for the Jint version 4.18.2
+ * In JavaScriptEngineSwitcher.Yantra added support for the YantraJS version 1.2.515
+
 ## v3.35.3 - November 2, 2026
  * In JavaScriptEngineSwitcher.Jint added support for the Jint version 4.17.0
  * In JavaScriptEngineSwitcher.NiL added support for the NiL.JS version 2.6.1725
